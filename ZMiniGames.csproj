@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{15DC0E70-63CB-4A3A-9830-34CB68F21A5F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ZMiniGames</RootNamespace>
+    <AssemblyName>ZMiniGames</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="About.Designer.cs">
+      <DependentUpon>About.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BlackPieces\BlackBishop.cs" />
+    <Compile Include="BlackPieces\BlackBishop2.cs" />
+    <Compile Include="BlackPieces\BlackKing.cs" />
+    <Compile Include="BlackPieces\BlackKnight.cs" />
+    <Compile Include="BlackPieces\BlackKnight2.cs" />
+    <Compile Include="BlackPieces\BlackPawn.cs" />
+    <Compile Include="BlackPieces\BlackQueen.cs" />
+    <Compile Include="BlackPieces\BlackRook1.cs" />
+    <Compile Include="BlackPieces\BlackRook2.cs" />
+    <Compile Include="Classes\Enums.cs" />
+    <Compile Include="Classes\Fruit.cs" />
+    <Compile Include="Classes\Ghost.cs" />
+    <Compile Include="Classes\HighScores.cs" />
+    <Compile Include="Classes\Pacman.cs" />
+    <Compile Include="Classes\PacmanBoard.cs" />
+    <Compile Include="Classes\PacmanGame.cs" />
+    <Compile Include="Classes\Sounds.cs" />
+    <Compile Include="ClickUserClass.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ClickUserClass.Designer.cs">
+      <DependentUpon>ClickUserClass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConnectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConnectionForm.Designer.cs">
+      <DependentUpon>ConnectionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DrawGhost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmAbout.Designer.cs">
+      <DependentUpon>frmAbout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmHelp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmHelp.Designer.cs">
+      <DependentUpon>frmHelp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmHighScores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmHighScores.Designer.cs">
+      <DependentUpon>frmHighScores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmPacmanGame.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPacmanGame.Designer.cs">
+      <DependentUpon>frmPacmanGame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gameplay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gameplay.Designer.cs">
+      <DependentUpon>Gameplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InGameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InGameForm.Designer.cs">
+      <DependentUpon>InGameForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KeyDown.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lists of Points\PointLists.cs" />
+    <Compile Include="MainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu.Designer.cs">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainWindow.Designer.cs">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MiniGames.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MiniGames.Designer.cs">
+      <DependentUpon>MiniGames.cs</DependentUpon>
+    </Compile>
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.8.AssemblyAttributes.cs" />
+    <Compile Include="PathFindingAlgorithms\AStar.cs" />
+    <Compile Include="PathFindingAlgorithms\BestFirst.cs" />
+    <Compile Include="PathFindingAlgorithms\BreadthFirst.cs" />
+    <Compile Include="PathFindingAlgorithms\Map.cs" />
+    <Compile Include="PathFindingAlgorithms\Node.cs" />
+    <Compile Include="PathFindingAlgorithms\SearchAlgorithm.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="PromotionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromotionForm.Designer.cs">
+      <DependentUpon>PromotionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Signup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Signup.Designer.cs">
+      <DependentUpon>Signup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SignupCreateAcc.cs" />
+    <Compile Include="TableClass.cs" />
+    <Compile Include="TicTacToeGame.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TicTacToeGame.Designer.cs">
+      <DependentUpon>TicTacToeGame.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TypeOfMoves.cs" />
+    <Compile Include="UserManagement.cs" />
+    <Compile Include="WhitePieces\WhiteBishop.cs" />
+    <Compile Include="WhitePieces\WhiteBishop2.cs" />
+    <Compile Include="WhitePieces\WhiteKing.cs" />
+    <Compile Include="WhitePieces\WhiteKnight.cs" />
+    <Compile Include="WhitePieces\WhiteKnight2.cs" />
+    <Compile Include="WhitePieces\WhitePawn.cs" />
+    <Compile Include="WhitePieces\WhiteQueen.cs" />
+    <Compile Include="WhitePieces\WhiteRook1.cs" />
+    <Compile Include="WhitePieces\WhiteRook2.cs" />
+    <EmbeddedResource Include="About.resx">
+      <DependentUpon>About.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConnectionForm.resx">
+      <DependentUpon>ConnectionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmAbout.resx">
+      <DependentUpon>frmAbout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmHelp.resx">
+      <DependentUpon>frmHelp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmHighScores.resx">
+      <DependentUpon>frmHighScores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmPacmanGame.resx">
+      <DependentUpon>frmPacmanGame.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gameplay.resx">
+      <DependentUpon>Gameplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InGameForm.resx">
+      <DependentUpon>InGameForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu.resx">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainWindow.resx">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MiniGames.resx">
+      <DependentUpon>MiniGames.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Forms.frmAbout.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Forms.frmHelp.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Forms.frmMain.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Forms.frmPacmanGame.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Forms.frmScores.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Gameplay.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.HomePage.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Login.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.MiniGames.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Properties.Resources.resources" />
+    <EmbeddedResource Include="obj\Debug\ZMiniGames.Signup.resources" />
+    <EmbeddedResource Include="PromotionForm.resx">
+      <DependentUpon>PromotionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Signup.resx">
+      <DependentUpon>Signup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TicTacToeGame.resx">
+      <DependentUpon>TicTacToeGame.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="bin\Debug\ZMiniGames.exe.config" />
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferences.cache" />
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="obj\Debug\TempPE\.editorconfig" />
+    <None Include="obj\Debug\ZMiniGames.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\ZMiniGames.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\ZMiniGames.csproj.GenerateResource.cache" />
+    <None Include="obj\Debug\ZMiniGames.csproj.Up2Date" />
+    <None Include="obj\project.assets.json" />
+    <None Include="obj\project.nuget.cache" />
+    <None Include="obj\ZMiniGames.csproj.nuget.dgspec.json" />
+    <None Include="obj\ZMiniGames.csproj.nuget.g.props" />
+    <None Include="obj\ZMiniGames.csproj.nuget.g.targets" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Apple.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\banner.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhost.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostDown1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostDown2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostLeft1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostLeft2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostRight1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostRight2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostUp1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueGhostUp2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BonusBGhost1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BonusBGhost2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BonusWGhost1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BonusWGhost2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cherry.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyesDown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyesLeft.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyesRight.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyesUp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Galaxian Boss.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Key.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maze2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Melon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pacman.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGhost.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostDown1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostDown2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostLeft1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostLeft2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostRight1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostRight2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostUp1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PinkGostUp2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosDown1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosDown2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosLeft1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosLeft2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosRight1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosRight2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGost.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosUp1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RedGosUp2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spritesheet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Strawberry.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Wiki-background.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGost.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostDown1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostDown2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostLeft1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostLeft2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostRight1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostRight2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostUp1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YellowGostUp2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\15f9d133a94ce3283f06c18957eb9e66.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\01.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\06.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\07.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dot1.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dot2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dot12.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Dies.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Eating_Cherry.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Eating_Ghost.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Extra_Live.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Intermission.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Opening_Song.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Siren.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Waka_Waka.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pacman_Waka_Waka_Cut.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\siren.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\siren2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sound Effect %286%29.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wakka_wakka1.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wakka_wakka2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Guna.UI2.WinForms">
+      <Version>2.0.4.6</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\26f0a76f553177d010855ab32b4391e4.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\360_F_599535831_pwQFVG0qtf6ksLXeVTnUwFMvoW5H0WiS.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3237472.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3237472-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\230264918-5a306905-0219-4ce5-b258-1072d2436bb4.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Confirm.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lovepik-blue-light-abstract-gradient-background-image_401900055.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tcf-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tech.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ZthundGame-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Guna.UI2.dll" />
+    <Content Include="bin\Debug\Kepek\SotetBastya.png" />
+    <Content Include="bin\Debug\Kepek\SotetFuto.png" />
+    <Content Include="bin\Debug\Kepek\SotetHuszar.png" />
+    <Content Include="bin\Debug\Kepek\SotetKiraly.png" />
+    <Content Include="bin\Debug\Kepek\SotetKiralyno.png" />
+    <Content Include="bin\Debug\Kepek\SotetParaszt.png" />
+    <Content Include="bin\Debug\Kepek\VilagosBastya.png" />
+    <Content Include="bin\Debug\Kepek\VilagosFuto.png" />
+    <Content Include="bin\Debug\Kepek\VilagosHuszar.png" />
+    <Content Include="bin\Debug\Kepek\VilagosKiraly.png" />
+    <Content Include="bin\Debug\Kepek\VilagosKiralyno.png" />
+    <Content Include="bin\Debug\Kepek\VilagosParaszt.png" />
+    <Content Include="bin\Debug\Newtonsoft.Json.dll" />
+    <Content Include="bin\Debug\ZMiniGames.exe" />
+    <Content Include="bin\Debug\ZMiniGames.pdb" />
+    <Content Include="obj\Debug\TempPE\Properties.Resources.Designer.cs.dll" />
+    <Content Include="obj\Debug\ZMiniGames.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\ZMiniGames.exe" />
+    <Content Include="obj\Debug\ZMiniGames.pdb" />
+    <Content Include="obj\Release\ZMiniGames.csproj.FileListAbsolute.txt" />
+    <None Include="Resources\X15.png" />
+    <None Include="Resources\X14.png" />
+    <None Include="Resources\X13.png" />
+    <None Include="Resources\X12.png" />
+    <None Include="Resources\X11.png" />
+    <None Include="Resources\X10.png" />
+    <None Include="Resources\X9.png" />
+    <None Include="Resources\X8.png" />
+    <None Include="Resources\X7.png" />
+    <None Include="Resources\X6.png" />
+    <None Include="Resources\X5.png" />
+    <None Include="Resources\X4.png" />
+    <None Include="Resources\X3.png" />
+    <None Include="Resources\X2.png" />
+    <None Include="Resources\X1.png" />
+    <None Include="Resources\X0.png" />
+    <None Include="Resources\O15.png" />
+    <None Include="Resources\O14.png" />
+    <None Include="Resources\O13.png" />
+    <None Include="Resources\O12.png" />
+    <None Include="Resources\O11.png" />
+    <None Include="Resources\O10.png" />
+    <None Include="Resources\O9.png" />
+    <None Include="Resources\O8.png" />
+    <None Include="Resources\O7.png" />
+    <None Include="Resources\O6.png" />
+    <None Include="Resources\O5.png" />
+    <None Include="Resources\O4.png" />
+    <None Include="Resources\O3.png" />
+    <None Include="Resources\O2.png" />
+    <None Include="Resources\O1.png" />
+    <None Include="Resources\O0.png" />
+    <None Include="Resources\Grid.png" />
+    <None Include="Resources\VilagosParaszt.png" />
+    <None Include="Resources\VilagosKiralyno.png" />
+    <None Include="Resources\VilagosKiraly1.png" />
+    <None Include="Resources\VilagosHuszar1.png" />
+    <None Include="Resources\VilagosFuto1.png" />
+    <None Include="Resources\VilagosBastya1.png" />
+    <None Include="Resources\SotetParaszt1.png" />
+    <None Include="Resources\SotetKiralyno2.png" />
+    <None Include="Resources\SotetKiraly1.png" />
+    <None Include="Resources\SotetHuszar1.png" />
+    <None Include="Resources\SotetFuto1.png" />
+    <None Include="Resources\SotetBastya1.png" />
+    <None Include="Resources\VilagosKiraly.png" />
+    <None Include="Resources\VilagosHuszar.png" />
+    <None Include="Resources\VilagosFuto.png" />
+    <None Include="Resources\VilagosBastya.png" />
+    <None Include="Resources\SotetParaszt.png" />
+    <None Include="Resources\SotetKiralyno1.png" />
+    <None Include="Resources\SotetKiraly.png" />
+    <None Include="Resources\SotetHuszar.png" />
+    <None Include="Resources\SotetFuto.png" />
+    <None Include="Resources\SotetBastya.png" />
+    <None Include="Resources\SotetKiralyno.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
